@@ -439,7 +439,7 @@ type V1MeetingRoomsRoomCallPut200Response struct {
 // V1MeetingRoomsRoomCallPutRequest struct for V1MeetingRoomsRoomCallPutRequest
 type V1MeetingRoomsRoomCallPutRequest struct {
     // 会议ID
-    MeetingId int64 `json:"meeting_id"`
+    MeetingId uint64 `json:"meeting_id"`
     // 会议室 ID，与 mra_address 二选一。
     MeetingRoomId *string `json:"meeting_room_id,omitempty"`
     MraAddress *V1MeetingRoomsCancelRoomCallPutRequestMraAddress `json:"mra_address,omitempty"`
